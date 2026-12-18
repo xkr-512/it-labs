@@ -1,7 +1,5 @@
 # SNMP monitoring on Debian and Cisco
 
-[Read the procedure in French (PDF, 12 pages)](Procedure_Supervision_SNMP_Debian_Cisco.pdf)
-
 ## Objective
 
 Use a Debian monitoring server to collect SNMP notifications from a Linux host and a physical Cisco switch.
