@@ -14,6 +14,6 @@ A collection of practical labs completed during my studies.
 
 | Lab | Description | Tools |
 | --- | --- | --- |
-| [SNMP monitoring on Debian and Cisco](network-monitoring/snmp-debian-cisco/) | Monitor SSH and file size on Debian, collect Cisco switch events, and verify SNMP access controls. [PDF in French](network-monitoring/snmp-debian-cisco/Procedure_Supervision_SNMP_Debian_Cisco.pdf) | Net-SNMP, Cisco IOS, rsyslog, Bash, Wireshark |
+| [SNMP monitoring on Debian and Cisco](network-monitoring/snmp-debian-cisco/) | Monitor SSH and file size on Debian, collect Cisco switch events, and verify SNMP access controls. | Net-SNMP, Cisco IOS, rsyslog, Bash, Wireshark |
 
 Lab reports are available in PDF format and written in French.
